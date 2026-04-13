@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"on-tertiary-fixed": "#090060", "surface-container-high": "#1d2024", "primary-container": "#6c9fff", "on-primary-fixed-variant": "#002a61", "on-secondary-fixed-variant": "#784400", "surface-bright": "#292c32", "surface-dim": "#0c0e12", "surface-container": "#171a1e", "on-surface": "#f9f9fe", "inverse-on-surface": "#535559", "surface-variant": "#23262b", "primary-fixed": "#6c9fff", "surface-tint": "#85adff", background: "#0c0e12", "tertiary-fixed-dim": "#9999ff", primary: "#85adff", "on-secondary-fixed": "#502b00", error: "#ff716c", "on-surface-variant": "#aaabaf", tertiary: "#9392ff", "tertiary-dim": "#9392ff", "tertiary-fixed": "#a9a8ff", "error-container": "#9f0519", "on-secondary": "#482600", surface: "#0c0e12", "surface-container-highest": "#23262b", "surface-container-low": "#111317", "on-primary-fixed": "#000000", "inverse-primary": "#005bc2", "on-tertiary-container": "#010021", "secondary-fixed-dim": "#ffb46b", "primary-dim": "#0070eb", "on-error-container": "#ffa8a3", "on-primary-container": "#00214f", "on-tertiary": "#0f0078", "secondary-fixed": "#ffc794", outline: "#74757a", "on-secondary-container": "#fff6f1", "outline-variant": "#46484c", "error-dim": "#d7383b", "secondary-container": "#8c5000", "tertiary-container": "#7d7cfe", "on-primary": "#002c65", "on-error": "#490006", "secondary-dim": "#ea8900", "surface-container-lowest": "#000000", "inverse-surface": "#f9f9fe", "primary-fixed-dim": "#5191ff", "on-tertiary-fixed-variant": "#271ea7", secondary: "#fe9400", "on-background": "#f9f9fe"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, fontFamily: {headline: ["Inter"], body: ["Inter"], label: ["Inter"], display: "Inter"}}}};</script>
+<style>
+        body { font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl no-border bg-gradient-to-b from-slate-50 to-transparent">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400">cloud</span>
+<h1 class="text-xl font-bold tracking-tighter text-slate-900 dark:text-slate-50 font-['Inter'] tracking-tight">Atmosphere</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-slate-500 dark:text-slate-400 hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors active:scale-95 duration-200 p-2 rounded-full">search</button>
+</div>
+</div>
+</header>
+<main class="max-w-4xl mx-auto px-6 pt-8">
+<!-- Hero Forecast Info -->
+<section class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<p class="text-on-surface-variant font-medium tracking-wide uppercase text-xs mb-2">Extended Outlook</p>
+<h2 class="text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface">5-Day Forecast</h2>
+<div class="flex items-center gap-2 mt-4 text-primary font-semibold">
+<span class="material-symbols-outlined">arrow_back</span>
+<a class="hover:underline" href="#">Back to Today</a>
+</div>
+</div>
+<!-- Unit Toggle -->
+<div class="flex bg-surface-container-high p-1 rounded-xl w-fit">
+<button class="px-5 py-2 rounded-lg bg-surface-container-lowest text-primary font-bold shadow-sm transition-all duration-200">°C</button>
+<button class="px-5 py-2 rounded-lg text-on-surface-variant font-medium hover:text-on-surface transition-all duration-200">°F</button>
+</div>
+</section>
+<!-- Bento Grid Forecast -->
+<div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+<!-- Day 1: Large/Featured -->
+<div class="md:col-span-3 glass-card rounded-3xl p-8 flex flex-col justify-between min-h-[320px] shadow-[0_-10px_40px_rgba(0,0,0,0.04)] relative overflow-hidden">
+<div class="z-10">
+<h3 class="text-2xl font-bold">Monday</h3>
+<p class="text-on-surface-variant">Mostly Sunny</p>
+</div>
+<div class="flex items-center justify-between z-10">
+<div class="flex flex-col">
+<span class="text-7xl font-extrabold tracking-tighter text-primary">24°</span>
+<span class="text-lg text-on-surface-variant font-medium">Low 16°</span>
+</div>
+<span class="material-symbols-outlined text-8xl text-secondary" style="font-variation-settings: 'FILL' 1;">wb_sunny</span>
+</div>
+<!-- Decorative background accent -->
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-primary/10 rounded-full blur-3xl"></div>
+</div>
+<!-- Day 2 -->
+<div class="md:col-span-2 bg-surface-container-low rounded-3xl p-8 flex flex-col justify-between shadow-[0_-10px_40px_rgba(0,0,0,0.04)]">
+<div>
+<h3 class="text-xl font-bold">Tuesday</h3>
+<p class="text-on-surface-variant">Cloudy</p>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex flex-col">
+<span class="text-5xl font-bold tracking-tight">21°</span>
+<span class="text-sm text-on-surface-variant font-medium">Low 14°</span>
+</div>
+<span class="material-symbols-outlined text-6xl text-on-surface-variant">cloud</span>
+</div>
+</div>
+<!-- Day 3 -->
+<div class="bg-surface-container-low rounded-3xl p-6 flex flex-col items-center justify-center gap-4 text-center">
+<span class="text-sm font-semibold uppercase tracking-wider text-on-surface-variant">Wed</span>
+<span class="material-symbols-outlined text-4xl text-primary-container" style="font-variation-settings: 'FILL' 1;">rainy</span>
+<div>
+<span class="text-2xl font-bold block">19°</span>
+<span class="text-xs text-on-surface-variant">Low 12°</span>
+</div>
+</div>
+<!-- Day 4 -->
+<div class="bg-surface-container-low rounded-3xl p-6 flex flex-col items-center justify-center gap-4 text-center">
+<span class="text-sm font-semibold uppercase tracking-wider text-on-surface-variant">Thu</span>
+<span class="material-symbols-outlined text-4xl text-on-surface-variant">partly_cloudy_day</span>
+<div>
+<span class="text-2xl font-bold block">22°</span>
+<span class="text-xs text-on-surface-variant">Low 15°</span>
+</div>
+</div>
+<!-- Day 5 -->
+<div class="md:col-span-3 glass-card rounded-3xl p-8 flex items-center justify-between shadow-[0_-10px_40px_rgba(0,0,0,0.04)] bg-gradient-to-br from-surface-container-lowest to-surface-container-low">
+<div>
+<h3 class="text-xl font-bold">Friday</h3>
+<p class="text-on-surface-variant">Scattered Showers</p>
+<div class="mt-4 inline-flex items-center gap-2 px-3 py-1 bg-error-container/10 text-error-dim rounded-full text-xs font-bold">
+<span class="material-symbols-outlined text-sm">umbrella</span>
+                        60% Precipitation
+                    </div>
+</div>
+<div class="text-right">
+<span class="text-5xl font-bold tracking-tight block">18°</span>
+<span class="text-on-surface-variant font-medium">Low 11°</span>
+</div>
+</div>
+</div>
+<!-- Atmospheric Highlight Module -->
+<section class="mt-12 mb-16">
+<div class="bg-surface-container-highest/30 rounded-3xl p-1 relative overflow-hidden">
+<div class="bg-surface-container-lowest rounded-[22px] p-8 flex flex-col md:flex-row items-center gap-8">
+<img alt="Satellite view" class="w-full md:w-48 h-48 object-cover rounded-2xl shadow-xl" data-alt="Abstract satellite weather radar showing swirling atmospheric pressure systems in deep blues and cyan neon highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDwvwA25pSab0nRvjWvUhmn1CoCMYZADqrY7uHIcxGp7UyrAvqSOfqE_EI8fEnZdAy2h0qQDjBHqHoN1K_63bJadCMFDqnAj09DVdILw0jt_ts1zwML5SqRgl8YI-4u_opIY5Ct0MQc24uQ7QXaU-li2eVehH6ejtdYkCOoAxN5spTeUvzDfm1ks3EUluwB5Xigvy6aSdfn_aYISS0rn7AC4hp8iZwM3D71mbuzFWPlO-BQYbCr2E2AEtyJ3Oj7ETMi9kjJup4HpQ"/>
+<div class="flex-1">
+<span class="text-primary font-bold text-xs uppercase tracking-widest">Radar Insights</span>
+<h4 class="text-2xl font-bold mt-1">Approaching Front</h4>
+<p class="text-on-surface-variant mt-2 leading-relaxed">A low-pressure system is moving in from the northwest, expected to bring cooler air and precipitation by Wednesday morning. Visibility will remain high through Tuesday evening.</p>
+<button class="mt-6 flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all">
+                            Explore Full Radar
+                            <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-white/70 dark:bg-slate-900/70 backdrop-blur-2xl shadow-[0_-10px_40px_rgba(0,0,0,0.04)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center bg-blue-100/50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 rounded-2xl px-5 py-2 hover:opacity-80 transition-opacity tap-highlight-none" href="#">
+<span class="material-symbols-outlined" data-icon="partly_sunny">partly_cloudy_day</span>
+<span class="text-[11px] font-medium font-['Inter'] mt-1">Forecast</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:opacity-80 transition-opacity tap-highlight-none" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="text-[11px] font-medium font-['Inter'] mt-1">Radar</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:opacity-80 transition-opacity tap-highlight-none" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-[11px] font-medium font-['Inter'] mt-1">Settings</span>
+</a>
+</nav>
+</body></html>

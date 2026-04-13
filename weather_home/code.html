@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html class="light dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"on-tertiary-fixed": "#090060", "surface-container-high": "#1d2024", "primary-container": "#6c9fff", "on-primary-fixed-variant": "#002a61", "on-secondary-fixed-variant": "#784400", "surface-bright": "#292c32", "surface-dim": "#0c0e12", "surface-container": "#171a1e", "on-surface": "#f9f9fe", "inverse-on-surface": "#535559", "surface-variant": "#23262b", "primary-fixed": "#6c9fff", "surface-tint": "#85adff", background: "#0c0e12", "tertiary-fixed-dim": "#9999ff", primary: "#85adff", "on-secondary-fixed": "#502b00", error: "#ff716c", "on-surface-variant": "#aaabaf", tertiary: "#9392ff", "tertiary-dim": "#9392ff", "tertiary-fixed": "#a9a8ff", "error-container": "#9f0519", "on-secondary": "#482600", surface: "#0c0e12", "surface-container-highest": "#23262b", "surface-container-low": "#111317", "on-primary-fixed": "#000000", "inverse-primary": "#005bc2", "on-tertiary-container": "#010021", "secondary-fixed-dim": "#ffb46b", "primary-dim": "#0070eb", "on-error-container": "#ffa8a3", "on-primary-container": "#00214f", "on-tertiary": "#0f0078", "secondary-fixed": "#ffc794", outline: "#74757a", "on-secondary-container": "#fff6f1", "outline-variant": "#46484c", "error-dim": "#d7383b", "secondary-container": "#8c5000", "tertiary-container": "#7d7cfe", "on-primary": "#002c65", "on-error": "#490006", "secondary-dim": "#ea8900", "surface-container-lowest": "#000000", "inverse-surface": "#f9f9fe", "primary-fixed-dim": "#5191ff", "on-tertiary-fixed-variant": "#271ea7", secondary: "#fe9400", "on-background": "#f9f9fe"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, fontFamily: {headline: ["Inter"], body: ["Inter"], label: ["Inter"], display: "Inter"}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-module {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface min-h-screen pb-24">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 w-full z-50 bg-white/80 backdrop-blur-xl no-border bg-gradient-to-b from-slate-50 to-transparent">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-blue-600" data-icon="cloud">cloud</span>
+<span class="text-xl font-bold tracking-tighter text-slate-900 font-['Inter']">Atmosphere</span>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-blue-600 font-semibold font-['Inter'] tracking-tight" href="#">Forecast</a>
+<a class="text-slate-500 hover:bg-slate-100/50 transition-colors px-3 py-1 rounded-lg" href="#">Radar</a>
+<a class="text-slate-500 hover:bg-slate-100/50 transition-colors px-3 py-1 rounded-lg" href="#">Settings</a>
+</div>
+<button class="p-2 hover:bg-slate-100/50 transition-colors rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined text-blue-600" data-icon="search">search</span>
+</button>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 pt-4">
+<!-- Search Section -->
+<div class="mb-10 max-w-2xl">
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant/50" data-icon="search">search</span>
+</div>
+<input class="w-full bg-surface-container-high border-none rounded-xl py-4 pl-12 pr-4 focus:ring-2 focus:ring-primary/20 text-on-surface placeholder:text-on-surface-variant/60 transition-all" placeholder="Search city..." type="text"/>
+</div>
+</div>
+<!-- Hero Weather State -->
+<section class="relative overflow-hidden rounded-[2rem] p-8 md:p-12 mb-8 bg-gradient-to-br from-primary-container to-surface-bright shadow-[0_40px_80px_-20px_rgba(0,88,187,0.1)]">
+<div class="relative z-10 grid md:grid-cols-2 gap-8 items-center">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-on-primary-container">
+<span class="material-symbols-outlined text-xl" data-icon="location_on">location_on</span>
+<h2 class="text-2xl font-bold tracking-tight">San Francisco, CA</h2>
+</div>
+<p class="text-on-surface-variant font-medium">Monday, 24 May • 10:45 AM</p>
+<div class="pt-8 flex items-end gap-2">
+<h1 class="text-8xl md:text-9xl font-extrabold tracking-tighter text-on-primary-container">72°</h1>
+<span class="text-4xl font-bold text-on-primary-container/40 pb-4">F</span>
+</div>
+<p class="text-2xl font-medium text-on-surface-variant">Partly Cloudy</p>
+</div>
+<div class="flex justify-center md:justify-end items-center relative">
+<!-- Illustrative Weather Icon -->
+<div class="relative w-64 h-64 flex items-center justify-center">
+<div class="absolute w-48 h-48 bg-secondary-container rounded-full blur-3xl opacity-30 animate-pulse"></div>
+<span class="material-symbols-outlined text-[12rem] text-primary" data-icon="partly_sunny" style="font-variation-settings: 'FILL' 1;">partly_cloudy_day</span>
+</div>
+</div>
+</div>
+<!-- Decorative atmospheric elements -->
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full -mr-24 -mt-24 blur-[100px]"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-tertiary-container/10 rounded-full -ml-32 -mb-32 blur-[80px]"></div>
+</section>
+<!-- Weather Stats Grid -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<!-- Humidity Card -->
+<div class="glass-module p-6 rounded-3xl flex items-center gap-5">
+<div class="w-14 h-14 rounded-2xl bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="humidity_percentage">humidity_percentage</span>
+</div>
+<div>
+<p class="text-sm font-medium text-on-surface-variant">Humidity</p>
+<p class="text-xl font-bold text-on-surface">64%</p>
+</div>
+</div>
+<!-- Wind Card -->
+<div class="glass-module p-6 rounded-3xl flex items-center gap-5">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" data-icon="air">air</span>
+</div>
+<div>
+<p class="text-sm font-medium text-on-surface-variant">Wind Speed</p>
+<p class="text-xl font-bold text-on-surface">12 mph</p>
+</div>
+</div>
+<!-- Condition Card -->
+<div class="glass-module p-6 rounded-3xl flex items-center gap-5">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="wb_twilight">wb_twilight</span>
+</div>
+<div>
+<p class="text-sm font-medium text-on-surface-variant">UV Index</p>
+<p class="text-xl font-bold text-on-surface">4 Moderate</p>
+</div>
+</div>
+</section>
+<!-- Hourly Forecast Bento -->
+<section class="mb-12">
+<h3 class="text-lg font-bold mb-6 text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+                Today's Forecast
+            </h3>
+<div class="flex overflow-x-auto pb-4 gap-4 no-scrollbar">
+<div class="flex-shrink-0 w-28 p-4 glass-module rounded-3xl flex flex-col items-center gap-3">
+<p class="text-xs font-bold text-on-surface-variant">Now</p>
+<span class="material-symbols-outlined text-primary" data-icon="partly_sunny">partly_cloudy_day</span>
+<p class="text-lg font-bold">72°</p>
+</div>
+<div class="flex-shrink-0 w-28 p-4 bg-primary text-on-primary rounded-3xl flex flex-col items-center gap-3 shadow-lg shadow-primary/20 scale-105">
+<p class="text-xs font-bold opacity-80">1 PM</p>
+<span class="material-symbols-outlined" data-icon="sunny" style="font-variation-settings: 'FILL' 1;">sunny</span>
+<p class="text-lg font-bold">75°</p>
+</div>
+<div class="flex-shrink-0 w-28 p-4 glass-module rounded-3xl flex flex-col items-center gap-3">
+<p class="text-xs font-bold text-on-surface-variant">2 PM</p>
+<span class="material-symbols-outlined text-primary" data-icon="sunny">sunny</span>
+<p class="text-lg font-bold">74°</p>
+</div>
+<div class="flex-shrink-0 w-28 p-4 glass-module rounded-3xl flex flex-col items-center gap-3">
+<p class="text-xs font-bold text-on-surface-variant">3 PM</p>
+<span class="material-symbols-outlined text-primary" data-icon="cloud">cloud</span>
+<p class="text-lg font-bold">71°</p>
+</div>
+<div class="flex-shrink-0 w-28 p-4 glass-module rounded-3xl flex flex-col items-center gap-3">
+<p class="text-xs font-bold text-on-surface-variant">4 PM</p>
+<span class="material-symbols-outlined text-primary" data-icon="cloud">cloud</span>
+<p class="text-lg font-bold">69°</p>
+</div>
+<div class="flex-shrink-0 w-28 p-4 glass-module rounded-3xl flex flex-col items-center gap-3">
+<p class="text-xs font-bold text-on-surface-variant">5 PM</p>
+<span class="material-symbols-outlined text-primary" data-icon="partly_sunny">partly_cloudy_day</span>
+<p class="text-lg font-bold">67°</p>
+</div>
+<div class="flex-shrink-0 w-28 p-4 glass-module rounded-3xl flex flex-col items-center gap-3">
+<p class="text-xs font-bold text-on-surface-variant">6 PM</p>
+<span class="material-symbols-outlined text-primary" data-icon="partly_sunny">partly_cloudy_day</span>
+<p class="text-lg font-bold">65°</p>
+</div>
+</div>
+</section>
+<!-- Secondary Insights Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-24">
+<div class="glass-module p-8 rounded-[2rem] flex flex-col justify-between aspect-video md:aspect-auto">
+<div>
+<p class="text-sm font-bold text-on-surface-variant mb-4 uppercase tracking-widest">Radar Map</p>
+<h4 class="text-xl font-bold mb-2">Live Precipitation</h4>
+</div>
+<div class="flex-1 min-h-[200px] bg-surface-container-high rounded-2xl overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="Satellite map view of the San Francisco bay area with colorful heat map overlays indicating cloud density and rainfall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk8nQcJfWucsfnIeJLqYpOMOgzrFY_W1_Dthyzj7Ce0R2alcDbNQLjaiIA3B366IV_Mj3gdvVACCp4d2CZaPpUfS2CUzUJq-ifwpOgCNbrfctsL8YydvC2HZht8POgIKB8CEorYuqT_c3h5-4HJxbRPTHr5enBqHJcqHOGNSWC4HpA0Y2BVKQRUletgTAlBFmigLgA2SpajuHi8Dsm6xGnkQe0zLc0-vI_SctQcvu8ZMfuWYFvOl2G4Oh7h-4iSPPpSue8_E_zBPQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur rounded-full px-3 py-1 flex items-center gap-2">
+<span class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></span>
+<span class="text-[10px] font-bold">LIVE</span>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<div class="glass-module p-8 rounded-[2rem] flex items-center justify-between">
+<div>
+<p class="text-sm font-bold text-on-surface-variant mb-1 uppercase tracking-widest">Sunrise</p>
+<p class="text-2xl font-bold">6:12 AM</p>
+</div>
+<span class="material-symbols-outlined text-secondary text-5xl" data-icon="light_mode">light_mode</span>
+</div>
+<div class="glass-module p-8 rounded-[2rem] flex items-center justify-between">
+<div>
+<p class="text-sm font-bold text-on-surface-variant mb-1 uppercase tracking-widest">Sunset</p>
+<p class="text-2xl font-bold">8:24 PM</p>
+</div>
+<span class="material-symbols-outlined text-tertiary text-5xl" data-icon="bedtime">bedtime</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-white/70 backdrop-blur-2xl rounded-t-3xl shadow-[0_-10px_40px_rgba(0,0,0,0.04)] md:hidden">
+<a class="flex flex-col items-center justify-center bg-blue-100/50 text-blue-700 rounded-2xl px-5 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="partly_sunny">partly_cloudy_day</span>
+<span class="text-[11px] font-medium font-['Inter'] mt-1">Forecast</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="text-[11px] font-medium font-['Inter'] mt-1">Radar</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-[11px] font-medium font-['Inter'] mt-1">Settings</span>
+</a>
+</nav>
+</body></html>
